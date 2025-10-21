@@ -22,4 +22,4 @@ if s > 59:
     s -= 10
 else: print("Multi-Class Discount: $0.00")
 print(f"Final Total: ${s:.2f}")
-print("Thank you for registering!\n")
+print("Thank you for registering!\n") 
